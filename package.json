@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "frida-il2cpp-bridge": "^0.14.0"
+  }
+}
